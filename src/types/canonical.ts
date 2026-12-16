@@ -7,6 +7,7 @@ export const QualityEnum = z.enum([
   'lead_off',
   'out_of_range',
   'calibrating',
+  'invalid',
 ]);
 export type Quality = z.infer<typeof QualityEnum>;
 
